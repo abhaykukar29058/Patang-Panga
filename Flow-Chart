@@ -1,0 +1,94 @@
+# 🪁 Patang Panga – Game Flowchart
+
+This flowchart explains the complete gameplay process of **Patang Panga**, a kite-flying and kite-fighting game.
+
+## 🔄 Gameplay Flowchart
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Open Patang Panga]
+    B --> C[Main Menu]
+    C --> D{Choose an option}
+
+    D -->|Settings| E[Select Difficulty]
+    E --> F[Adjust Sound, Music and Volume]
+    F --> C
+
+    D -->|Fly| G[Initialize Game]
+    G --> H[Start Level 1]
+    H --> I[Control Kite]
+    
+    I --> J[Fly and Avoid Hazards]
+    J --> K{Collision with Rival Kite, String or Crow?}
+
+    K -->|Yes| L[Lose One Life]
+    K -->|No| M[Continue Flying]
+
+    L --> N{Lives Remaining?}
+    N -->|No| O[Game Over]
+    N -->|Yes| M
+
+    M --> P{Collect Coin?}
+    P -->|Yes| Q[Improve Manjha]
+    P -->|No| R[Continue Gameplay]
+    Q --> R
+
+    R --> S{Touch Rival Kite?}
+    S -->|Yes| T[Cut Rival Kite and Earn Points]
+    S -->|No| U[Continue Gameplay]
+    T --> V[Update Score]
+    V --> W[Check Distance]
+    U --> W
+
+    W --> X{Reached Next 300m Level?}
+    X -->|Yes| Y[Level Up and Bonus Points]
+    X -->|No| Z[Continue Current Level]
+    Y --> I
+    Z --> I
+
+    O --> AA[Calculate Final Score]
+    AA --> AB[Save New Best Score if Achieved]
+    AB --> AC{Play Again?}
+    AC -->|Yes| G
+    AC -->|No| AD([Exit Game])
+```
+
+## 🎮 Game Controls
+
+- **Mouse:** Drag to steer the kite.
+- **Touchscreen:** Drag with your finger.
+- **Keyboard:** Left / Right Arrow or A / D.
+
+## ⚙️ Game Features
+
+- Three difficulty modes: Easy, Normal and Hard.
+- Coins improve the kite's manjha.
+- Avoid rival kites, sharp strings and crows.
+- Hearts represent remaining lives.
+- New levels every 300 metres.
+- Bonus points and heart restoration on qualifying levels.
+- High scores and settings saved using Local Storage.
+- Sound effects and background music.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Canvas API
+- Web Audio API
+- Local Storage
+
+## 🌐 Play Online
+
+[Play Patang Panga](https://abhaykukar29058.github.io/patang-panga/)
+
+## 👨‍💻 Developer
+
+**Abhay Kumar**
+
+GitHub: [https://github.com/abhaykukar29058](https://github.com/abhaykukar29058)
+
+---
+
+*Thank you for playing Patang Panga! 🪁*
